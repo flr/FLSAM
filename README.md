@@ -1,7 +1,7 @@
 
 # FLSAM
-- Version: 2.1.1
-- Date: 2020-05-26
+- Version: 3.0.1
+- Date: 19-12-2026
 - Author: M.R. Payne <mpa ΑΤ aqua.dtu.dk>, N.T. Hintzen <niels.hintzen ΑΤ wur.nl>
 - Maintainer: M.R. Payne <mpa ΑΤ aqua.dtu.dk>, N.T. Hintzen <niels.hintzen ΑΤ wur.nl>
 - Repository: <https://github.com/flr/FLCore/>
