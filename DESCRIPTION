@@ -16,6 +16,7 @@ Collate:
   "FLSAM.out.R"
   "FLR2SAM.R"
   "SAM2FLR.R"
+  "SAM2FLIndices.R"
   "accessors.R"       
   "af.R"              
   "anf.r"

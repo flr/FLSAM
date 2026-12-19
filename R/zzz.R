@@ -1,12 +1,9 @@
 .onAttach <- function(lib,pkg) {
 
-packageStartupMessage(sprintf("\nFLSAM %s (%s)",packageDescription("FLSAM")$Version,
-           packageDescription("FLSAM")$Date), "\n",
+packageStartupMessage(sprintf("\nFLSAM %s (%s)",
+  packageDescription("FLSAM")$Version,
+  packageDescription("FLSAM")$Date), "\n",
 "------------------------------------------------------------------------------
-
-* NOTE: This version of FLSAM requires a particular version of the
-    'stockassessment' package. Please install using
-	  devtools::install_github('fishfollower/SAM/stockassessment', ref='components')
 
 * This package is an FLR wrapper to SAM, the State-space Assessment Model
     developed by Anders Nielsen, DTU-Aqua. For details regarding SAM, 
@@ -22,7 +19,4 @@ packageStartupMessage(sprintf("\nFLSAM %s (%s)",packageDescription("FLSAM")$Vers
     documentation is also availabe through the standard R help system - use
     help(package='FLSAM') to get started there.
 ------------------------------------------------------------------------------")
-
-if(packageVersion("stockassessment") != "0.12.0")
-  stop("Version of stockassessment is not compatible with FLSAM, see above.")
 }
